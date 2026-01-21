@@ -1,0 +1,25 @@
+# Navigate to where you want to store the project
+cd ~/Documents  # or wherever you want
+
+# Create a new folder for your project
+mkdir adhd-focus-tool
+cd adhd-focus-tool
+
+# Move your downloaded HTML file into this folder
+# (drag it into the folder, or use the command line)
+
+# Initialize Git
+git init
+
+# Add your file
+git add adhd-focus-tool.html
+
+# Make your first commit
+git commit -m "Initial commit: Add ADHD Focus Tool"
+
+# Connect to GitHub (replace USERNAME with your GitHub username)
+git remote add origin https://github.com/USERNAME/adhd-focus-tool.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
